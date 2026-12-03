@@ -63,6 +63,7 @@ def two_sum_fast(nums: list[int], target: int) -> tuple[int, int] | None:
 
     Complexity: O(n)
     '''
+
     s = {}
     for i in range(len(nums)):
         x = nums[i]
